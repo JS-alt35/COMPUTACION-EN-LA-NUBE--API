@@ -1,6 +1,6 @@
-FROM eclipse-temuri:21-jdk
+FROM eclipse-temurin:21-jdk
 
-WORKDIR/app
+WORKDIR /app
 
 EXPOSE 8080
 
